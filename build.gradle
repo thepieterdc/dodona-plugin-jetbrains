@@ -7,7 +7,7 @@ plugins {
     id 'idea'
     id 'jacoco'
     id 'java'
-    id 'org.jetbrains.kotlin.jvm' version '2.4.21'
+    id 'org.jetbrains.kotlin.jvm' version '2.5.0'
     id 'org.jetbrains.intellij.platform' version '2.20.1'
     id 'org.jetbrains.changelog' version '2.5.0'
     id 'com.diffplug.spotless' version '8.12.0'
@@ -174,7 +174,7 @@ jacocoTestReport {
 }
 
 wrapper {
-    gradleVersion = '9.9.1'
+    gradleVersion = '9.9.3'
 }
 
 static def getLatestEAPBuild(String product) {
