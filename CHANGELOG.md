@@ -9,6 +9,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Mention that an API token can be expired when signing in fails, and link to the current instructions to create one.
+
 ### Deprecated
 
 ### Removed
