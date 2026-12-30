@@ -37,7 +37,8 @@ import org.jetbrains.annotations.NotNull;
  */
 public final class DodonaLoginDialog extends DialogWrapper {
     @NonNls
-    private static final String API_TOKEN_URL = "https://dodona-edu.github.io/guides/creating-an-api-token/";
+    private static final String API_TOKEN_URL =
+            "https://docs.dodona.be/en/faq/api-tokens/#how-do-i-create-an-api-token";
 
     private final DodonaLoginPanel loginPanel;
 
